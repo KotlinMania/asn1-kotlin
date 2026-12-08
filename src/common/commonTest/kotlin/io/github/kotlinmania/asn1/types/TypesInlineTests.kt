@@ -2,7 +2,6 @@
 package io.github.kotlinmania.asn1.types
 
 import io.github.kotlinmania.asn1.asciiBytes
-import io.github.kotlinmania.asn1.bitstring.BitString
 import io.github.kotlinmania.asn1.objectidentifier.ObjectIdentifier
 import io.github.kotlinmania.asn1.parser.Depth
 import io.github.kotlinmania.asn1.parser.ParseError

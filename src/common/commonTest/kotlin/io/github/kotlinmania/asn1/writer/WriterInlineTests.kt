@@ -60,10 +60,8 @@ import io.github.kotlinmania.asn1.types.OwnedBigUint
 import io.github.kotlinmania.asn1.types.PrintableString
 import io.github.kotlinmania.asn1.types.SequenceOfWriter
 import io.github.kotlinmania.asn1.types.SequenceWriter
-import io.github.kotlinmania.asn1.types.SetElementWriter
 import io.github.kotlinmania.asn1.types.SetOfWriter
 import io.github.kotlinmania.asn1.types.SetWriter
-import io.github.kotlinmania.asn1.types.SimpleAsn1Writable
 import io.github.kotlinmania.asn1.types.UniversalString
 import io.github.kotlinmania.asn1.types.UtcTime
 import io.github.kotlinmania.asn1.types.Utf8String
