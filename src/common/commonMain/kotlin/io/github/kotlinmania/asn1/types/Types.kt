@@ -1614,7 +1614,7 @@ public typealias Asn1X509GeneralizedTime = X509GeneralizedTime.Companion
 
 private fun pow10UInt(exp: Int): UInt {
     var result = 1u
-    for (i in 0 until exp) {
+    repeat(exp) {
         result *= 10u
     }
     return result

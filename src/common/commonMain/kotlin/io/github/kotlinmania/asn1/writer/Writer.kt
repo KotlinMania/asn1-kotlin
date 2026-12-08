@@ -97,7 +97,7 @@ internal fun insertAtPosition(
     pos: Int,
     data: List<UByte>,
 ): WriteUnitResult {
-    for (i in 0 until data.size) {
+    repeat(data.size) {
         when (val res = buf.pushByte(0u)) {
             is Result.Ok -> Unit
             is Result.Err -> return Result.Err(res.errValue())

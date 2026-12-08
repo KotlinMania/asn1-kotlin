@@ -81,7 +81,7 @@ public open class Tag(
             val n128 = U128.fromUInt(this.value)
             val len = base128Length(n128)
             val origLen = dest.len()
-            for (unused in 0 until len) {
+            repeat(len) {
                 when (val r = dest.pushByte(0u.toUByte())) {
                     is Result.Ok -> r.okValue()
                     is Result.Err -> return Result.Err(r.errValue())
